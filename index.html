@@ -689,24 +689,8 @@ html, body { overflow-x: clip; }
 <meta property="og:image" content="https://www.hariswebdevelopment.com/images/og-card.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0d0d'/><text x='16' y='23' font-size='22' text-anchor='middle' fill='%23c8f557' font-family='sans-serif'>h</text></svg>">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hariharan T", "jobTitle": "Web Developer & SEO Specialist", "url": "https://www.hariswebdevelopment.com/", "address": {"@type": "PostalAddress", "addressLocality": "Coimbatore", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/in/hari-haran-b72261216/"]}</script>
-<script>
-/* Paste your Google Analytics Measurement ID below. Nothing loads until you do. */
-const GA_ID = 'G-9VZR8QMSB2';
-if (GA_ID) {
-  const s = document.createElement('script');
-  s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-  document.head.appendChild(s);
-  window.dataLayer = window.dataLayer || [];
-  window.gtag = function(){ dataLayer.push(arguments); };
-  gtag('js', new Date()); gtag('config', GA_ID);
-  document.addEventListener('click', e => {
-    const a = e.target.closest('a'); if (!a) return;
-    if (a.href.includes('wa.me')) gtag('event', 'whatsapp_click');
-    else if (a.href.startsWith('mailto:')) gtag('event', 'email_click');
-    else if (a.href.includes('linkedin.com')) gtag('event', 'linkedin_click');
-  });
-}
-</script>
+<!-- Analytics: keep this line -->
+<script src="analytics.js"></script>
 </head>
 <body>
 
