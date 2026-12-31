@@ -18,7 +18,7 @@ const PROJECTS = [
       "wordpress",
       "seo"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "name": "Labxcite",
@@ -35,7 +35,7 @@ const PROJECTS = [
       "wordpress",
       "ecommerce"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "name": "Ishtika Homes",
@@ -51,7 +51,7 @@ const PROJECTS = [
       "seo",
       "custom"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "name": "Quble",
@@ -97,7 +97,7 @@ const PROJECTS = [
     "filters": [
       "wordpress"
     ],
-    "featured": true
+    "featured": false
   },
   {
     "name": "Bharathi Creative Studio",
