@@ -645,6 +645,13 @@ footer { padding-bottom: 6rem !important; }
 a[href], button, .filter-btn { cursor: pointer; }
 .service ul { margin: 1rem 0 0 1.1rem; color: var(--white2); line-height: 1.9; }
 .wa-widget { bottom: 5rem !important; }
+/* Sticky skills column on wider screens */
+html, body { overflow-x: clip; }
+@media (min-width: 901px) {
+  .about-grid { align-items: start; }
+  .about-right { position: sticky; top: 100px; align-self: start; }
+}
+.service li strong { color: var(--white); font-weight: 500; }
 </style>
 <link rel="canonical" href="https://www.hariswebdevelopment.com/">
 <meta property="og:type" content="website">
@@ -747,7 +754,13 @@ if (GA_ID) {
   <div class="section-label reveal">Services</div>
   <h2 class="section-title reveal">How I can <span class="lime">help.</span></h2>
   <div class="services-grid">
-    <div class="service reveal"><h3>Business websites &amp; online stores</h3><p>Built around your business and budget: WordPress, WooCommerce, custom-coded sites or AI-assisted development. Figma designs turned into working pages.</p></div>
+    <div class="service reveal"><h3>Business websites &amp; online stores</h3><p>I build your website the way that suits your business:</p><ul>
+      <li><strong>WordPress:</strong> business sites and blogs you can update yourself</li>
+      <li><strong>WooCommerce:</strong> online stores built on WordPress</li>
+      <li><strong>Shopify:</strong> online stores with customised themes, set up so you can easily manage products and orders</li>
+      <li><strong>Custom coded:</strong> HTML, CSS, JavaScript and PHP for a design made around you</li>
+      <li><strong>AI-assisted:</strong> a quicker route from idea to working website</li>
+    </ul></div>
     <div class="service reveal"><h3>SEO that supports your business</h3><p>Helping the right customers find you, and making it easier for them to get in touch or buy.</p><ul><li>Website audit and fixes</li><li>Keyword and competitor research</li><li>On-page SEO and content planning</li><li>Technical SEO, speed and schema</li><li>Local SEO and Google Business Profile</li><li>Tracking and regular reports</li></ul></div>
     <div class="service reveal"><h3>Fixes &amp; migrations</h3><p>Malware recovery, server migrations and help with a site that has stopped working properly.</p></div>
   </div>
