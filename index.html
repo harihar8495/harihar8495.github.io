@@ -652,6 +652,34 @@ html, body { overflow-x: clip; }
   .about-right { position: sticky; top: 100px; align-self: start; }
 }
 .service li strong { color: var(--white); font-weight: 500; }
+/* Service cards */
+.service { position: relative; overflow: hidden; display: flex; flex-direction: column; background: var(--bg2); padding: 2rem; transition: transform .3s, border-color .3s, box-shadow .3s; }
+.service::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: var(--lime); transform: scaleX(0); transform-origin: left; transition: transform .4s; }
+.service.reveal.visible:hover, .service:hover, .service:focus-within { transform: translateY(-6px); border-color: rgba(200,245,87,.45); box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+.service:hover::before, .service:focus-within::before { transform: scaleX(1); }
+.service-num { font-family: 'Syne', sans-serif; font-size: 2.6rem; font-weight: 800; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--lime); margin-bottom: 1.25rem; transition: color .3s; }
+.service:hover .service-num { color: var(--lime); }
+.service h3 { font-size: 1.25rem; }
+.service ul { list-style: none; margin: 1rem 0 1.75rem; }
+.service li { position: relative; padding-left: 1.4rem; margin-bottom: .35rem; }
+.service li::before { content: '→'; position: absolute; left: 0; color: var(--lime); }
+.service-link { margin-top: auto; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--lime); text-decoration: none; font-weight: 500; }
+.service-link span { display: inline-block; transition: transform .3s; }
+.service-link:hover span { transform: translateX(6px); }
+/* Services as full-width rows */
+.services-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+.service { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: 2.5rem; padding: 2.25rem; }
+.service-head { display: flex; flex-direction: column; align-items: flex-start; }
+.service-head .service-link { border-top: 0; margin-top: 1rem; padding-top: 0; }
+.service ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .75rem; margin: 0; align-content: center; }
+.service li { border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.1rem; margin: 0; line-height: 1.6; transition: border-color .25s, background .25s, transform .25s; }
+.service li::before { content: none; }
+.service li strong { display: block; margin-bottom: .25rem; }
+.service li:hover { border-color: var(--lime); background: var(--lime-dim2); transform: translateY(-3px); }
+.service.reveal.visible:hover, .service:hover, .service:focus-within { transform: none; }
+.service::before { inset: 0 auto 0 0; width: 3px; height: auto; transform: scaleY(0); transform-origin: top; }
+.service:hover::before, .service:focus-within::before { transform: scaleY(1); }
+@media (max-width: 800px) { .service { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.5rem; } .service ul { grid-template-columns: 1fr; } }
 </style>
 <link rel="canonical" href="https://www.hariswebdevelopment.com/">
 <meta property="og:type" content="website">
@@ -754,15 +782,15 @@ if (GA_ID) {
   <div class="section-label reveal">Services</div>
   <h2 class="section-title reveal">How I can <span class="lime">help.</span></h2>
   <div class="services-grid">
-    <div class="service reveal"><h3>Business websites &amp; online stores</h3><p>I build your website the way that suits your business:</p><ul>
-      <li><strong>WordPress:</strong> business sites and blogs you can update yourself</li>
-      <li><strong>WooCommerce:</strong> online stores built on WordPress</li>
-      <li><strong>Shopify:</strong> online stores with customised themes, set up so you can easily manage products and orders</li>
-      <li><strong>Custom coded:</strong> HTML, CSS, JavaScript and PHP for a design made around you</li>
-      <li><strong>AI-assisted:</strong> a quicker route from idea to working website</li>
+    <div class="service reveal"><div class="service-head"><span class="service-num">01</span><h3>Business websites &amp; online stores</h3><p>I build your website the way that suits your business:</p><a class="service-link" href="#contact">Plan your website <span>→</span></a></div><ul>
+      <li><strong>WordPress</strong>Business sites and blogs you can update yourself</li>
+      <li><strong>WooCommerce</strong>Online stores built on WordPress</li>
+      <li><strong>Shopify</strong>Online stores with customised themes, set up so you can easily manage products and orders</li>
+      <li><strong>Custom coded</strong>HTML, CSS, JavaScript and PHP for a design made around you</li>
+      <li><strong>AI-assisted</strong>A quicker route from idea to working website</li>
     </ul></div>
-    <div class="service reveal"><h3>SEO that supports your business</h3><p>Helping the right customers find you, and making it easier for them to get in touch or buy.</p><ul><li>Website audit and fixes</li><li>Keyword and competitor research</li><li>On-page SEO and content planning</li><li>Technical SEO, speed and schema</li><li>Local SEO and Google Business Profile</li><li>Tracking and regular reports</li></ul></div>
-    <div class="service reveal"><h3>Fixes &amp; migrations</h3><p>Malware recovery, server migrations and help with a site that has stopped working properly.</p></div>
+    <div class="service reveal"><div class="service-head"><span class="service-num">02</span><h3>SEO that supports your business</h3><p>Helping the right customers find you, and making it easier for them to get in touch or buy.</p><a class="service-link" href="#contact">Improve your SEO <span>→</span></a></div><ul><li>Website audit and fixes</li><li>Keyword and competitor research</li><li>On-page SEO and content planning</li><li>Technical SEO, speed and schema</li><li>Local SEO and Google Business Profile</li><li>Tracking and regular reports</li></ul></div>
+    <div class="service reveal"><div class="service-head"><span class="service-num">03</span><h3>Fixes &amp; migrations</h3><p>Getting your website safe, stable and back to work.</p><a class="service-link" href="#contact">Get your site fixed <span>→</span></a></div><ul><li>Malware clean-up and recovery</li><li>Server and hosting migrations</li><li>Repairs for broken pages and features</li></ul></div>
   </div>
 </section>
 
