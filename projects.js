@@ -136,10 +136,16 @@ const PROJECTS = [
     "name": "Toto Baby",
     "url": "https://totobaby.in/",
     "image": "totobaby.avif",
-    "label": "Business Website",
-    "description": "Website for Toto Baby.",
-    "tags": [],
-    "filters": [],
+    "label": "WooCommerce · Online Store",
+    "description": "WooCommerce online store for Toto Baby.",
+    "tags": [
+      "WordPress",
+      "WooCommerce"
+    ],
+    "filters": [
+      "wordpress",
+      "ecommerce"
+    ],
     "featured": false
   }
 ];
