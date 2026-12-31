@@ -50,7 +50,7 @@ a:focus-visible, button:focus-visible {
   --radius: 4px;
 }
 
-html { scroll-behavior: smooth; cursor: auto; }
+html { scroll-behavior: smooth;}
 
 body {
   font-family: 'Cabinet Grotesk', sans-serif;
@@ -121,7 +121,7 @@ nav {
 .nav-cta:hover { background: #d9ff77; transform: translateY(-1px); }
 .hamburger {
   display: none; flex-direction: column; gap: 5px;
-  cursor: auto; background: none; border: none; padding: 4px;
+background: none; border: none; padding: 4px;
 }
 .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--white); transition: 0.3s; }
 .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4px, 4.5px); }
@@ -203,7 +203,7 @@ nav {
   letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--white2); background: transparent;
   border: 1px solid var(--border2); padding: 0.45rem 1rem;
-  border-radius: 2px; cursor: auto; transition: all 0.2s;
+  border-radius: 2px;transition: all 0.2s;
 }
 .filter-btn:hover { border-color: var(--lime); color: var(--lime); }
 .filter-btn.active {
@@ -390,6 +390,7 @@ footer { padding-bottom: 6rem !important; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
 }
+a[href], button, .filter-btn { cursor: pointer; }
 </style>
 <link rel="canonical" href="https://www.hariswebdevelopment.com/portfolio/">
 <meta property="og:type" content="website">
