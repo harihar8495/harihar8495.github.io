@@ -2,7 +2,7 @@
 
 Personal portfolio for **Hariharan T** — Web Developer & SEO Specialist based in Coimbatore, India.
 
-🌐 **Live site:** [hariharan84.github.io](https://hariharan84.github.io)
+🌐 **Live site:** [harihar8495.github.io](https://www.hariswebdevelopment.com)
 
 ---
 
@@ -10,13 +10,13 @@ Personal portfolio for **Hariharan T** — Web Developer & SEO Specialist based 
 
 | File | URL |
 |------|-----|
-| `index.html` | `hariharan84.github.io/` |
-| `portfolio/index.html` | `hariharan84.github.io/portfolio/` |
+| `index.html` | `harihar8495.github.io/` |
+| `portfolio/index.html` | `harihar8495.github.io/portfolio/` |
 
 ## Folder Structure
 
 ```
-hariharan84.github.io/
+harihar8495.github.io/
 ├── index.html           ← Home page
 ├── portfolio/
 │   └── index.html       ← Portfolio page
@@ -29,34 +29,27 @@ hariharan84.github.io/
 └── README.md
 ```
 
-## Adding a New Project
+## Adding or updating a project
 
-Open `portfolio/index.html` and find the comment block:
-
-```
-/* ADD PROJECT HERE */
-```
-
-Copy the project card template in that section, fill in:
-- `href` → live project URL
-- `data-category` → one or more of: `wordpress shopify ecommerce seo software`
-- `src` → path to screenshot in `images/` folder (use `../images/filename.avif`)
-- Project name, description, tags
+1. Save the screenshot in `images/` (about 1500 x 1125).
+2. Open `projects.js`, copy one `{ ... }` block (keep the commas between blocks) and edit it.
+3. Set `"featured": true` to show it on the home page.
+4. Commit and push. Both pages update.
 
 ## Deploying to GitHub Pages
 
-1. Create a repo named **exactly** `hariharan84.github.io` on GitHub
+1. Create a repo named **exactly** `harihar8495.github.io` on GitHub
 2. Push all files to the `main` branch:
    ```bash
    git init
    git add .
    git commit -m "Initial portfolio"
    git branch -M main
-   git remote add origin https://github.com/hariharan84/hariharan84.github.io.git
+   git remote add origin https://github.com/harihar8495/harihar8495.github.io.git
    git push -u origin main
    ```
 3. Go to **Settings → Pages → Source → Deploy from branch → main / (root)**
-4. Site goes live at `https://hariharan84.github.io` within ~60 seconds
+4. Site goes live at `https://www.hariswebdevelopment.com` within ~60 seconds
 
 ## Tech
 

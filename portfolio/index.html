@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Portfolio — Hariharan · Web Developer & SEO Specialist</title>
-<meta name="description" content="Full project portfolio of Hariharan — WordPress, Shopify, WooCommerce, SEO, and Software projects from Chennai, India.">
+<meta name="description" content="Full project portfolio of Hariharan — WordPress, Shopify, WooCommerce, SEO, and Software projects from Coimbatore, India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Cabinet+Grotesk:wght@300;400;500;700;800&display=swap" rel="stylesheet">
@@ -50,7 +50,7 @@ a:focus-visible, button:focus-visible {
   --radius: 4px;
 }
 
-html { scroll-behavior: smooth; cursor: none; }
+html { scroll-behavior: smooth; cursor: auto; }
 
 body {
   font-family: 'Cabinet Grotesk', sans-serif;
@@ -121,7 +121,7 @@ nav {
 .nav-cta:hover { background: #d9ff77; transform: translateY(-1px); }
 .hamburger {
   display: none; flex-direction: column; gap: 5px;
-  cursor: none; background: none; border: none; padding: 4px;
+  cursor: auto; background: none; border: none; padding: 4px;
 }
 .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--white); transition: 0.3s; }
 .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4px, 4.5px); }
@@ -203,7 +203,7 @@ nav {
   letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--white2); background: transparent;
   border: 1px solid var(--border2); padding: 0.45rem 1rem;
-  border-radius: 2px; cursor: none; transition: all 0.2s;
+  border-radius: 2px; cursor: auto; transition: all 0.2s;
 }
 .filter-btn:hover { border-color: var(--lime); color: var(--lime); }
 .filter-btn.active {
@@ -384,15 +384,43 @@ footer {
   .portfolio-section { padding: 3rem 5vw 5rem; }
   footer { flex-direction: column; align-items: flex-start; }
 }
+button, .filter-btn { cursor: pointer; }
+footer { padding-bottom: 6rem !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
+}
 </style>
+<link rel="canonical" href="https://www.hariswebdevelopment.com/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio — Hariharan · Web Developer & SEO Specialist">
+<meta property="og:description" content="Full project portfolio of Hariharan — WordPress, Shopify, WooCommerce, SEO, and Software projects from Coimbatore, India.">
+<meta property="og:url" content="https://www.hariswebdevelopment.com/portfolio/">
+<meta property="og:image" content="https://www.hariswebdevelopment.com/images/og-card.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0d0d'/><text x='16' y='23' font-size='22' text-anchor='middle' fill='%23c8f557' font-family='sans-serif'>h</text></svg>">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hariharan T", "jobTitle": "Web Developer & SEO Specialist", "url": "https://www.hariswebdevelopment.com/", "address": {"@type": "PostalAddress", "addressLocality": "Coimbatore", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/in/hari-haran-b72261216/"]}</script>
+<script>
+/* Paste your Google Analytics Measurement ID below. Nothing loads until you do. */
+const GA_ID = '';
+if (GA_ID) {
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', GA_ID);
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a'); if (!a) return;
+    if (a.href.includes('wa.me')) gtag('event', 'whatsapp_click');
+    else if (a.href.startsWith('mailto:')) gtag('event', 'email_click');
+    else if (a.href.includes('linkedin.com')) gtag('event', 'linkedin_click');
+  });
+}
+</script>
 </head>
 <body>
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
-
-<!-- CURSOR -->
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
 
 <!-- NAV -->
 <nav>
@@ -424,8 +452,8 @@ footer {
 <header class="page-header" id="main-content">
   <div class="ph-bg" aria-hidden="true">WORK</div>
   <div class="ph-tag">Full Portfolio</div>
-  <h1 class="page-title">Every project.<br><span class="lime">Every detail.</span></h1>
-  <p class="page-sub">A curated collection of WordPress, Shopify, WooCommerce, SEO, and software projects — each one built to perform.</p>
+  <h1 class="page-title">Selected<br><span class="lime">freelance work.</span></h1>
+  <p class="page-sub">A curated collection of WordPress, WooCommerce, SEO, and custom-coded projects — delivered independently. I’ve also worked on many more as part of a company team.</p>
 </header>
 
 <!-- FILTER BAR -->
@@ -433,173 +461,14 @@ footer {
   <span class="filter-label">Filter:</span>
   <button class="filter-btn active" data-filter="all">All</button>
   <button class="filter-btn" data-filter="wordpress">WordPress</button>
-  <button class="filter-btn" data-filter="shopify">Shopify</button>
   <button class="filter-btn" data-filter="ecommerce">Ecommerce</button>
   <button class="filter-btn" data-filter="seo">SEO</button>
-  <button class="filter-btn" data-filter="software">Software</button>
+  <button class="filter-btn" data-filter="custom">Custom Coded</button>
 </div>
 
 <!-- PORTFOLIO GRID -->
 <section class="portfolio-section">
   <div class="portfolio-grid" id="portfolioGrid">
-
-    <!-- ─── PROJECT 1 ─── -->
-    <a href="https://drpalmanickam.com" target="_blank" rel="noopener"
-       class="p-card reveal" data-category="wordpress seo">
-      <div class="p-img-wrap">
-        <img src="../images/drpals.avif"
-             alt="drpalmanickam.com" loading="lazy">
-        <div class="p-img-overlay">
-          <span class="p-overlay-link">Visit Site</span>
-        </div>
-      </div>
-      <div class="p-info">
-        <div class="p-category">WordPress · Personal Website · SEO</div>
-        <div class="p-name">Dr. Palmanickam</div>
-        <p class="p-desc">Clean, professional personal website for a medical professional. Built on WordPress with a custom theme, fully optimised for local search visibility and fast page loads.</p>
-        <div class="p-footer">
-          <span class="p-url">drpalmanickam.com</span>
-          <div class="p-tags">
-            <span class="p-tag-chip">WordPress</span>
-            <span class="p-tag-chip">SEO</span>
-            <span class="p-tag-chip">Elementor</span>
-          </div>
-        </div>
-      </div>
-    </a>
-
-    <!-- ─── PROJECT 2 ─── -->
-    <a href="https://explicit-finance.com" target="_blank" rel="noopener"
-       class="p-card reveal" data-category="wordpress seo">
-      <div class="p-img-wrap">
-        <img src="../images/explicit-finance.avif"
-             alt="explicit-finance.com" loading="lazy">
-        <div class="p-img-overlay">
-          <span class="p-overlay-link">Visit Site</span>
-        </div>
-      </div>
-      <div class="p-info">
-        <div class="p-category">WordPress · Financial Services · SEO</div>
-        <div class="p-name">Explicit Finance</div>
-        <p class="p-desc">Financial advisor website with trust-forward design, structured data markup, schema implementation, and a comprehensive on-page SEO strategy targeting high-intent keywords.</p>
-        <div class="p-footer">
-          <span class="p-url">explicit-finance.com</span>
-          <div class="p-tags">
-            <span class="p-tag-chip">WordPress</span>
-            <span class="p-tag-chip">SEO</span>
-            <span class="p-tag-chip">Rank Math</span>
-          </div>
-        </div>
-      </div>
-    </a>
-
-    <!-- ─── PROJECT 3 ─── -->
-    <a href="https://labxcite.com" target="_blank" rel="noopener"
-       class="p-card reveal" data-category="ecommerce">
-      <div class="p-img-wrap">
-        <img src="../images/labxcite.avif"
-             alt="labxcite.com" loading="lazy">
-        <div class="p-img-overlay">
-          <span class="p-overlay-link">Visit Site</span>
-        </div>
-      </div>
-      <div class="p-info">
-        <div class="p-category">WooCommerce · Ecommerce</div>
-        <div class="p-name">Labxcite</div>
-        <p class="p-desc">Full-featured WooCommerce ecommerce store with custom product pages, optimised checkout flow, inventory management, and payment gateway integration.</p>
-        <div class="p-footer">
-          <span class="p-url">visualbirds.com</span>
-          <div class="p-tags">
-            <span class="p-tag-chip">WooCommerce</span>
-            <span class="p-tag-chip">PHP</span>
-            <span class="p-tag-chip">Elementor</span>
-          </div>
-        </div>
-      </div>
-    </a>
-
-    <!-- ─── PROJECT 4 ─── -->
-    <a href="https://wployalty.net" target="_blank" rel="noopener"
-       class="p-card reveal" data-category="software wordpress">
-      <div class="p-img-wrap">
-        <img src="../images/wployalty.avif"
-             alt="wployalty.net" loading="lazy">
-        <div class="p-img-overlay">
-          <span class="p-overlay-link">Visit Site</span>
-        </div>
-      </div>
-      <div class="p-info">
-        <div class="p-category">Software Product · WordPress</div>
-        <div class="p-name">WPLoyalty</div>
-        <p class="p-desc">Product website for a WordPress loyalty & rewards plugin. Conversion-focused layout with feature showcases, pricing tables, and documentation architecture.</p>
-        <div class="p-footer">
-          <span class="p-url">wployalty.net</span>
-          <div class="p-tags">
-            <span class="p-tag-chip">WordPress</span>
-            <span class="p-tag-chip">Software</span>
-            <span class="p-tag-chip">SEO</span>
-          </div>
-        </div>
-      </div>
-    </a>
-
-<!-- Project 5 -->
-    <a href="https://www.ishtikahomes.com/" target="_blank" rel="noopener"
-       class="p-card reveal" data-category="software wordpress">
-      <div class="p-img-wrap">
-        <img src="../images/ishtkahomes.png"
-             alt="ishtikahomes" loading="lazy">
-        <div class="p-img-overlay">
-          <span class="p-overlay-link">Visit Site</span>
-        </div>
-      </div>
-      <div class="p-info">
-        <div class="p-category">Custom Coded · Base44</div>
-        <div class="p-name">Ishtika Homes</div>
-        <p class="p-desc">SEO-optimized real estate platform integrated with AI-driven design via Base44, featuring dynamic property listings, automated lead generation, and a high-performance UI/UX tailored for property discovery.</p>
-        <div class="p-footer">
-          <span class="p-url">ishtikahomes.com</span>
-          <div class="p-tags">
-            <!-- <span class="p-tag-chip">WordPress</span> -->
-            <span class="p-tag-chip">Custom-coding</span>
-            <span class="p-tag-chip">SEO</span>
-          </div>
-        </div>
-      </div>
-    </a>
-
-    <!-- ════════════════════════════════════════════
-         ADD PROJECT HERE
-         ─────────────────────────────────────────
-         Copy the block below and fill in your details:
-
-    <a href="https://LIVE-URL.com" target="_blank" rel="noopener"
-       class="p-card reveal" data-category="CATEGORY">
-      <!--
-        data-category options (space-separated if multiple):
-        wordpress | ecommerce | seo | software
-      -->
-      <!-- <div class="p-img-wrap">
-        <img src="YOUR-IMAGE-URL" alt="PROJECT NAME" loading="lazy">
-        <div class="p-img-overlay">
-          <span class="p-overlay-link">Visit Site</span>
-        </div>
-      </div>
-      <div class="p-info">
-        <div class="p-category">CATEGORY DISPLAY · TYPE</div>
-        <div class="p-name">Project Name</div>
-        <p class="p-desc">Short description of the project — what it does, what you built, what problem it solves.</p>
-        <div class="p-footer">
-          <span class="p-url">live-url.com</span>
-          <div class="p-tags">
-            <span class="p-tag-chip">WordPress</span>
-            <span class="p-tag-chip">SEO</span>
-          </div>
-        </div>
-      </div>
-    </a> -->
-    
-
     <div class="no-results" id="noResults">
       <div class="no-results-icon">◎</div>
       <div class="no-results-msg">No projects in this category yet.</div>
@@ -635,26 +504,22 @@ footer {
   <div class="wa-tooltip">Chat on WhatsApp</div>
 </div>
 
+<script src="../projects.js"></script>
 <script>
-/* ── CURSOR ── */
-const cursor = document.getElementById('cursor');
-const ring   = document.getElementById('cursor-ring');
-let mx = 0, my = 0, rx = 0, ry = 0;
-document.addEventListener('mousemove', e => {
-  mx = e.clientX; my = e.clientY;
-  cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
-});
-function animateRing() {
-  rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
-  ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
-  requestAnimationFrame(animateRing);
-}
-animateRing();
-document.querySelectorAll('a, button, .filter-btn, .p-card').forEach(el => {
-  el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-  el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
-});
-
+document.getElementById('noResults').insertAdjacentHTML('beforebegin', PROJECTS.map(p => `
+<a href="${p.url}" target="_blank" rel="noopener" class="p-card reveal" data-category="${p.filters.join(' ')}">
+  <div class="p-img-wrap"><img src="../images/${p.image}" alt="${p.name} website" loading="lazy">
+    <div class="p-img-overlay"><span class="p-overlay-link">Visit Site</span></div></div>
+  <div class="p-info">
+    <div class="p-category">${p.label}</div>
+    <div class="p-name">${p.name}</div>
+    <p class="p-desc">${p.description}</p>
+    <div class="p-footer"><span class="p-url">${new URL(p.url).hostname.replace('www.', '')}</span>
+      <div class="p-tags">${p.tags.map(t => `<span class="p-tag-chip">${t}</span>`).join('')}</div></div>
+  </div>
+</a>`).join(''));
+</script>
+<script>
 /* ── HAMBURGER ── */
 document.getElementById('hamburger').addEventListener('click', function() {
   this.classList.toggle('open');

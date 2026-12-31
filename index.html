@@ -49,7 +49,7 @@ a:focus-visible, button:focus-visible {
   --radius: 4px;
 }
 
-html { scroll-behavior: smooth; cursor: none; overflow-x: hidden; }
+html { scroll-behavior: smooth; cursor: auto; overflow-x: hidden; }
 
 body {
   font-family: 'Cabinet Grotesk', sans-serif;
@@ -318,7 +318,7 @@ nav {
   font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--bg); background: var(--lime);
   text-decoration: none; padding: 0.85rem 2rem; border-radius: var(--radius);
-  display: inline-block; border: none; cursor: none;
+  display: inline-block; border: none; cursor: auto;
   transition: background 0.2s, transform 0.15s;
   position: relative; overflow: hidden;
 }
@@ -329,7 +329,7 @@ nav {
   font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--lime); background: transparent;
   text-decoration: none; padding: 0.85rem 2rem; border-radius: var(--radius);
-  display: inline-block; border: 1px solid rgba(200,245,87,0.4); cursor: none;
+  display: inline-block; border: 1px solid rgba(200,245,87,0.4); cursor: auto;
   transition: border-color 0.2s, background 0.2s, transform 0.15s;
 }
 .btn-outline:hover { border-color: var(--lime); background: var(--lime-dim); }
@@ -625,15 +625,56 @@ footer {
   }
   .hero-grid { padding-top: 2rem; }
 }
+button, .filter-btn { cursor: pointer; }
+footer { padding-bottom: 6rem !important; }
+
+/* Compact hero */
+.hero { min-height: auto; padding-top: 96px; padding-bottom: 3rem; }
+.hero-grid { padding-top: 1rem; }
+.hero-name { margin-bottom: 1.25rem; }
+.hero-title { font-size: clamp(2.4rem, 5.5vw, 5rem); line-height: 1.05; margin-bottom: 0; }
+.hero-bottom { margin-top: 2rem; }
+/* Services */
+.services { padding: 5rem 4vw; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 2rem; }
+.service { border: 1px solid var(--border); border-radius: var(--radius); padding: 1.75rem; }
+.service h3 { font-family: 'Syne', sans-serif; color: var(--white); margin-bottom: 0.75rem; }
+.service p { color: var(--white2); line-height: 1.7; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
 </style>
+<link rel="canonical" href="https://www.hariswebdevelopment.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hariharan — Web Developer & SEO Specialist">
+<meta property="og:description" content="Hariharan is a Web Developer & SEO Specialist based in Coimbatore, India. Building fast, beautiful WordPress and Shopify websites that rank.">
+<meta property="og:url" content="https://www.hariswebdevelopment.com/">
+<meta property="og:image" content="https://www.hariswebdevelopment.com/images/og-card.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230d0d0d'/><text x='16' y='23' font-size='22' text-anchor='middle' fill='%23c8f557' font-family='sans-serif'>h</text></svg>">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Hariharan T", "jobTitle": "Web Developer & SEO Specialist", "url": "https://www.hariswebdevelopment.com/", "address": {"@type": "PostalAddress", "addressLocality": "Coimbatore", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/in/hari-haran-b72261216/"]}</script>
+<script>
+/* Paste your Google Analytics Measurement ID below. Nothing loads until you do. */
+const GA_ID = '';
+if (GA_ID) {
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', GA_ID);
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a'); if (!a) return;
+    if (a.href.includes('wa.me')) gtag('event', 'whatsapp_click');
+    else if (a.href.startsWith('mailto:')) gtag('event', 'email_click');
+    else if (a.href.includes('linkedin.com')) gtag('event', 'linkedin_click');
+  });
+}
+</script>
 </head>
 <body>
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
-
-<!-- CURSOR -->
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
 
 <!-- NAV -->
 <nav>
@@ -669,14 +710,7 @@ footer {
     <div>
       <div class="hero-name">Hariharan T</div>
       <div class="hero-tag">Available for projects · Coimbatore, India</div>
-      <h1 class="hero-title">
-        <span class="word"><span class="word-inner">Web</span></span>&#8203;
-        <span class="word"><span class="word-inner">&nbsp;</span></span>
-        <span class="word"><span class="word-inner lime">Developer</span></span>&#8203;
-        <span class="word"><span class="word-inner">&nbsp;&amp;&nbsp;</span></span>
-        <span class="word"><span class="word-inner">SEO</span></span>&#8203;
-        <span class="word"><span class="word-inner">&nbsp;Specialist</span></span>
-      </h1>
+      <h1 class="hero-title">Web <span class="lime">Developer</span><br>&amp; SEO Specialist</h1>
     </div>
     <div class="hero-meta">
       <div class="hero-location">📍 Coimbatore, IN</div>
@@ -684,7 +718,7 @@ footer {
     </div>
   </div>
   <div class="hero-bottom">
-    <p class="hero-desc">Building fast, beautiful WordPress and Shopify websites that rank on Google — and actually convert. 5+ years, 30+ projects, zero compromises.</p>
+    <p class="hero-desc">Building fast, beautiful WordPress and Shopify websites that rank on Google — and actually convert. 5+ years, 30+ projects across company and freelance work.</p>
     <div class="hero-actions">
       <a href="#projects" class="btn-primary magnetic">View My Work</a>
       <a href="portfolio/" class="btn-outline magnetic">Full Portfolio</a>
@@ -692,33 +726,31 @@ footer {
   </div>
 </section>
 
-<!-- TICKER -->
-<div class="ticker-wrap" aria-hidden="true">
-  <div class="ticker-track">
-    <div class="ticker-item">WordPress Development</div>
-    <div class="ticker-item">Shopify Development</div>
-    <div class="ticker-item">WooCommerce</div>
-    <div class="ticker-item">SEO Strategy</div>
-    <div class="ticker-item">Core Web Vitals</div>
-    <div class="ticker-item">Technical SEO</div>
-    <div class="ticker-item">Elementor</div>
-    <div class="ticker-item">PHP Development</div>
-    <div class="ticker-item">Google Analytics</div>
-    <div class="ticker-item">On-Page SEO</div>
-    <div class="ticker-item">Cloudflare</div>
-    <div class="ticker-item">WordPress Development</div>
-    <div class="ticker-item">Shopify Development</div>
-    <div class="ticker-item">WooCommerce</div>
-    <div class="ticker-item">SEO Strategy</div>
-    <div class="ticker-item">Core Web Vitals</div>
-    <div class="ticker-item">Technical SEO</div>
-    <div class="ticker-item">Elementor</div>
-    <div class="ticker-item">PHP Development</div>
-    <div class="ticker-item">Google Analytics</div>
-    <div class="ticker-item">On-Page SEO</div>
-    <div class="ticker-item">Cloudflare</div>
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="projects-header reveal">
+    <div>
+      <div class="section-label">Selected Work</div>
+      <h2 class="section-title">Latest <span class="lime">Projects</span></h2>
+    </div>
+    <a href="portfolio/" class="btn-outline magnetic">View All Projects →</a>
   </div>
-</div>
+  <div class="projects-grid"></div>
+  <div class="projects-footer reveal">
+    <a href="portfolio/" class="btn-primary magnetic">View All Projects →</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-label reveal">Services</div>
+  <h2 class="section-title reveal">How I can <span class="lime">help.</span></h2>
+  <div class="services-grid">
+    <div class="service reveal"><h3>Business websites &amp; online stores</h3><p>Built to suit your needs: WordPress, WooCommerce, custom HTML, CSS and JavaScript, or AI-assisted platforms such as Base44. I can also turn Figma designs into working pages.</p></div>
+    <div class="service reveal"><h3>Speed &amp; SEO</h3><p>Core Web Vitals, technical and on-page SEO, schema markup and analytics setup.</p></div>
+    <div class="service reveal"><h3>Fixes &amp; migrations</h3><p>Malware recovery, server migrations and help with a site that has stopped working properly.</p></div>
+  </div>
+</section>
 
 <!-- ABOUT -->
 <section class="about" id="about">
@@ -726,21 +758,20 @@ footer {
   <div class="about-grid">
     <div class="about-left reveal">
       <h2 class="section-title" style="margin-bottom:2rem;">I build websites that <span class="lime">perform.</span></h2>
-      <p>Hi, I'm <strong>Hariharan</strong> — a Web Developer based in Coimbatore, India with 4+ years of experience building WordPress and Shopify websites that are fast, secure, and built to rank.</p>
+      <p>Hi, I'm <strong>Hariharan</strong> — a Web Developer based in Coimbatore, India with 5+ years of experience building WordPress and Shopify websites that are fast, secure, and built to rank.</p>
       <p>I work closely with clients across different countries to understand their goals and deliver tailored solutions — from converting Figma designs into pixel-perfect pages, to recovering sites from malware attacks, to handling full end-to-end server migrations with zero data loss.</p>
-      <p>Beyond the build, I set up analytics, configure Google Workspace and Zoho integrations, and use tools like <strong>Microsoft Clarity and Hotjar</strong> to study real user behaviour and make data-backed design decisions. I actively use AI tools to improve development speed and quality.</p>
-      <p>Currently expanding into <strong>React and headless CMS</strong> to deliver more complex, future-ready web experiences.</p>
+      <p>Already have a website that isn’t bringing enquiries? I can redesign and improve it with your business goals and SEO in mind. I set up <strong>Google Analytics, Search Console, Tag Manager and Microsoft Clarity</strong>, so you can see how people find your site, what they do there and where they leave. We then use that data to decide what to improve next.</p>
       <div class="stats-row">
         <div class="stat-item">
-          <div class="stat-num counter" data-target="5">0<span>+</span></div>
+          <div class="stat-num counter" data-target="5">5<span>+</span></div>
           <div class="stat-label">Years Experience</div>
         </div>
         <div class="stat-item">
-          <div class="stat-num counter" data-target="150">0<span>+</span></div>
+          <div class="stat-num counter" data-target="150">150<span>+</span></div>
           <div class="stat-label">Pages Delivered</div>
         </div>
         <div class="stat-item">
-          <div class="stat-num counter" data-target="95">0<span>+</span></div>
+          <div class="stat-num counter" data-target="95">95<span>+</span></div>
           <div class="stat-label">Lighthouse Score</div>
         </div>
       </div>
@@ -804,44 +835,6 @@ footer {
   </div>
 </section>
 
-<!-- PROJECTS -->
-<section class="projects" id="projects">
-  <div class="projects-header reveal">
-    <div>
-      <div class="section-label">Selected Work</div>
-      <h2 class="section-title">Latest <span class="lime">Projects</span></h2>
-    </div>
-    <a href="portfolio/" class="btn-outline magnetic">View All Projects →</a>
-  </div>
-  <div class="projects-grid">
-    <a href="https://drpalmanickam.com" target="_blank" rel="noopener" class="project-card reveal">
-      <div class="project-img-wrap">
-        <img src="images/drpals.avif" alt="drpalmanickam.com" loading="lazy">
-      </div>
-      <div class="project-info">
-        <div class="project-tag">WordPress · SEO · Personal Website</div>
-        <div class="project-name">Dr. Palmanickam</div>
-        <div class="project-desc">Personal website for a medical professional — clean design, fast load times, and on-page SEO configured for local search visibility.</div>
-        <div class="project-url">drpalmanickam.com</div>
-      </div>
-    </a>
-    <a href="https://explicit-finance.com" target="_blank" rel="noopener" class="project-card reveal">
-      <div class="project-img-wrap">
-        <img src="images/explicit-finance.avif" alt="explicit-finance.com" loading="lazy">
-      </div>
-      <div class="project-info">
-        <div class="project-tag">WordPress · SEO · Financial Services</div>
-        <div class="project-name">Explicit Finance</div>
-        <div class="project-desc">Financial advisor website with trust-forward design, structured data markup, and a full SEO strategy targeting high-intent keywords.</div>
-        <div class="project-url">explicit-finance.com</div>
-      </div>
-    </a>
-  </div>
-  <div class="projects-footer reveal">
-    <a href="portfolio/" class="btn-primary magnetic">View All Projects →</a>
-  </div>
-</section>
-
 <!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="section-label reveal" style="justify-content:center;">Get In Touch</div>
@@ -874,46 +867,26 @@ footer {
   <div class="wa-tooltip">Chat on WhatsApp</div>
 </div>
 
+<script src="projects.js"></script>
 <script>
-/* ── CURSOR ── */
-const cursor = document.getElementById('cursor');
-const ring   = document.getElementById('cursor-ring');
-let mx = 0, my = 0, rx = 0, ry = 0;
-
-document.addEventListener('mousemove', e => {
-  mx = e.clientX; my = e.clientY;
-  cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
-});
-
-function animateRing() {
-  rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
-  ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
-  requestAnimationFrame(animateRing);
-}
-animateRing();
-
-document.querySelectorAll('a, button, .magnetic, .skill-tag, .project-card').forEach(el => {
-  el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-  el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
-});
-
+document.querySelector('.projects-grid').innerHTML = PROJECTS.filter(p => p.featured).map(p => `
+<a href="${p.url}" target="_blank" rel="noopener" class="project-card reveal">
+  <div class="project-img-wrap"><img src="images/${p.image}" alt="${p.name} website" loading="lazy"></div>
+  <div class="project-info">
+    <div class="project-tag">${p.label}</div>
+    <div class="project-name">${p.name}</div>
+    <div class="project-desc">${p.description}</div>
+    <div class="project-url">${new URL(p.url).hostname.replace('www.', '')}</div>
+  </div>
+</a>`).join('');
+</script>
+<script>
 /* ── HAMBURGER ── */
 const hamburger = document.getElementById('hamburger');
 const mobileMenu = document.getElementById('mobileMenu');
 hamburger.addEventListener('click', () => {
   hamburger.classList.toggle('open');
   mobileMenu.classList.toggle('open');
-});
-
-/* ── MAGNETIC BUTTONS ── */
-document.querySelectorAll('.magnetic').forEach(btn => {
-  btn.addEventListener('mousemove', e => {
-    const r = btn.getBoundingClientRect();
-    const x = e.clientX - r.left - r.width / 2;
-    const y = e.clientY - r.top  - r.height / 2;
-    btn.style.transform = `translate(${x * 0.25}px, ${y * 0.25}px)`;
-  });
-  btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
 });
 
 /* ── SCROLL REVEAL ── */
@@ -936,22 +909,6 @@ const navIO = new IntersectionObserver((entries) => {
 }, { threshold: 0.4 });
 sections.forEach(s => navIO.observe(s));
 
-/* ── COUNTER ANIMATION ── */
-function animateCounter(el) {
-  const target = parseInt(el.dataset.target);
-  const suffix = el.querySelector('span').outerHTML;
-  let count = 0;
-  const step = Math.ceil(target / 40);
-  const timer = setInterval(() => {
-    count = Math.min(count + step, target);
-    el.innerHTML = count + suffix;
-    if (count >= target) clearInterval(timer);
-  }, 35);
-}
-const counterIO = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); counterIO.unobserve(e.target); } });
-}, { threshold: 0.5 });
-document.querySelectorAll('.counter').forEach(el => counterIO.observe(el));
 </script>
 </body>
 </html>
